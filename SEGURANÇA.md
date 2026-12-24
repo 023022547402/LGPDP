@@ -40,6 +40,6 @@ Segurança: Devem ser adotadas medidas técnicas e administrativas aptas a prote
 
 Prevenção: Devem ser tomadas medidas para evitar a ocorrência de danos em virtude do tratamento de dados.
 
-Não discriminação: É vedado o tratamento de dados para fins Discriminatórios ilícitos ou abusivos.
+Não discriminação: É vedado o tratamento de dados para fins discriminatórios ilícitos ou abusivos.
 
 Responsabilização e prestação de contas: O agente deve demonstrar a adoção de medidas capazes de comprovar a sua conformidade com a lei.
